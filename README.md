@@ -41,6 +41,7 @@ MingSoft에서 개발 및 운영하는 개인 개발 프로젝트입니다.
 
 - Android 14 (API 34) 이상
 - ARM64(arm64-v8a) 기반 기기
+- Samsung Galaxy기기에서 가장 잘 작동합니다. (Bar형, Folderble형 최적화)
 
 지원 환경 이외의 기기에서는 정상적인 작동을 보장하지 않습니다.
 
