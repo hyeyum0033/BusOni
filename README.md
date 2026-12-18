@@ -112,5 +112,3 @@ Copyright © 2019-2026 MingSoft. All rights reserved.
 ---
 
 **BusOni · Developed by MingSoft**
-
-딱히 널 위해 만든 건 아니거든! 흥 😤
