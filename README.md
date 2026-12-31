@@ -62,8 +62,6 @@ Android 버전은 GitHub Releases를 통해 무료로 배포됩니다.
 - [전체 배포 버전 및 변경사항](https://github.com/hyeyum0033/BusOni/releases)
 - [Google Play 프로텍트 안내](https://github.com/hyeyum0033/BusOni/wiki/Google-Play-프로텍트-안내)
 
-개발 보류 기간에도 기존 배포 버전의 다운로드 및 설치는 가능합니다. 다만 운영체제 및 외부 공공데이터 API 변경에 대한 대응은 보장하지 않습니다.
-
 ### iOS 및 iPadOS 앱 설치 안내
 iOS 및 iPadOS 버전은 Apple의 공식 App Store를 통해 무료로 설치할 수 있습니다.
 
