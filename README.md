@@ -3,8 +3,10 @@
 **당신의 일상과 대중교통을 잇다.**
 
 ![Platform](https://img.shields.io/badge/Platform-Android-3DDC84)
+![Platform](https://img.shields.io/badge/Platform-ios-FF69B4)
 ![Status](https://img.shields.io/badge/Development-On%20Hold-orange)
-![Version](https://img.shields.io/github/v/release/hyeyum0033/BusOni)
+![Android Version](https://img.shields.io/github/v/release/hyeyum0033/BusOni?label=AOS%20Version)
+![iOS Version](https://img.shields.io/itunes/v/6852371079?label=iOS%20Version)
 ![Developer](https://img.shields.io/badge/Developer-MingSoft-2725B5)
 ![License](https://img.shields.io/badge/License-Proprietary-lightgrey)
 
