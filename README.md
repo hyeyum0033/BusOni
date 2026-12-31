@@ -49,7 +49,10 @@
 
 [![Download](https://img.shields.io/badge/Download-BusOni-2725B5?style=for-the-badge&logo=ios&logoColor=white)](https://apps.apple.com/kr/app/%EB%B2%84%EC%8A%A4%EC%98%A4%EB%8B%88/id6852371079)
 
-- [Google Play 프로텍트 안내](https://github.com/hyeyum0033/BusOni/wiki/Google-Play-프로텍트-안내)
+- Android 앱 설치 관련
+  - [Google Play 프로텍트 안내](https://github.com/hyeyum0033/BusOni/wiki/Google-Play-프로텍트-안내)
+- iOS 앱 설치 관련
+  - iOS의 경우 공식 App Store에서 설치가 가능합니다.
 
 ## ⚠️ 서비스 이용 유의사항
 
