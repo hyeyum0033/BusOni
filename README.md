@@ -44,9 +44,7 @@
 
 ## 📥 다운로드 및 설치
 
-[![Download](https://img.shields.io/badge/Download-BusOni-2725B5?style=for-the-badge&logo=android&logoColor=white)](https://github.com/hyeyum0033/BusOni/releases/latest)
-
-[![Download](https://img.shields.io/badge/Download-BusOni-2725B5?style=for-the-badge&logo=ios&logoColor=white)](https://apps.apple.com/kr/app/%EB%B2%84%EC%8A%A4%EC%98%A4%EB%8B%88/id6852371079)
+[![Download](https://img.shields.io/badge/Download-BusOni-2725B5?style=for-the-badge&logo=android&logoColor=white)](https://github.com/hyeyum0033/BusOni/releases/latest) [![Download](https://img.shields.io/badge/Download-BusOni-2725B5?style=for-the-badge&logo=ios&logoColor=white)](https://apps.apple.com/kr/app/%EB%B2%84%EC%8A%A4%EC%98%A4%EB%8B%88/id6852371079)
 
 - Android 앱 설치 관련
   - [Google Play 프로텍트 안내](https://github.com/hyeyum0033/BusOni/wiki/Google-Play-프로텍트-안내)
