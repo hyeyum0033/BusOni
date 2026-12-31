@@ -8,7 +8,6 @@
 ![Android Version](https://img.shields.io/github/v/release/hyeyum0033/BusOni?label=AOS%20Version)
 ![iOS Version](https://img.shields.io/itunes/v/6852371079?label=iOS%20Version)
 ![Developer](https://img.shields.io/badge/Developer-MingSoft-2725B5)
-![License](https://img.shields.io/badge/License-None-lightgrey)
 
 > [!IMPORTANT]
 > **Android 버전 개발 보류 안내 (Development on Hold)**
