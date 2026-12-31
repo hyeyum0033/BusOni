@@ -4,7 +4,8 @@
 
 ![Platform](https://img.shields.io/badge/Platform-Android-3DDC84)
 ![Platform](https://img.shields.io/badge/Platform-iOS-FF69B4)
-![Status](https://img.shields.io/badge/Development-On%20Hold-orange)
+![AOS Status](https://img.shields.io/badge/AOS%20Development-On%20Hold-orange)
+![iOS Status](https://img.shields.io/badge/iOS%20Development-Active-brightgreen)
 ![Android Version](https://img.shields.io/github/v/release/hyeyum0033/BusOni?label=AOS%20Version)
 ![iOS Version](https://img.shields.io/itunes/v/6852371079?label=iOS%20Version)
 ![Developer](https://img.shields.io/badge/Developer-MingSoft-2725B5)
