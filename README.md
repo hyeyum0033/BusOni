@@ -72,7 +72,6 @@ iOS 및 iPadOS 버전은 Apple의 공식 App Store를 통해 무료로 설치할
 ## 💬 고객지원
 서비스 이용 중 발생하는 오류 및 기능 개선 건의는 다음 경로를 통해 접수하실 수 있습니다.
 
-- [공식 Wiki](https://github.com/hyeyum0033/BusOni/wiki)
 - [GitHub Issues](https://github.com/hyeyum0033/BusOni/issues)
 
 Android 버전의 경우 개발 보류에 따라 오류 수정 및 기능 개선 사항의 반영이 지연되거나 제한될 수 있습니다.
