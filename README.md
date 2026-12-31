@@ -21,15 +21,6 @@
 >
 > 개발 재개 일정은 현재 미정입니다.
 
-## 📋 플랫폼별 개발 현황
-
-| 플랫폼 | 개발 상태 |
-|---|---|
-| iOS | 🟢 Active |
-| Android | 🟠 On Hold |
-
-본 저장소는 버스오니 Android 버전의 배포 및 관련 문서 제공을 목적으로 운영됩니다.
-
 ## 📖 서비스 소개
 
 버스오니(BusOni)는 MingSoft에서 독립적으로 개발 및 운영하는 대중교통 정보 안내 애플리케이션입니다.
@@ -52,17 +43,11 @@
 
 ## 📥 다운로드 및 설치
 
-버스오니 Android 버전은 GitHub Releases를 통하여 무료로 배포됩니다.
-
 [![Download](https://img.shields.io/badge/Download-BusOni-2725B5?style=for-the-badge&logo=android&logoColor=white)](https://github.com/hyeyum0033/BusOni/releases/latest)
 
 [![Download](https://img.shields.io/badge/Download-BusOni-2725B5?style=for-the-badge&logo=ios&logoColor=white)](https://apps.apple.com/kr/app/%EB%B2%84%EC%8A%A4%EC%98%A4%EB%8B%88/id6852371079)
 
 - [Google Play 프로텍트 안내](https://github.com/hyeyum0033/BusOni/wiki/Google-Play-프로텍트-안내)
-
-개발 보류 기간에도 기존 배포 버전은 다운로드할 수 있습니다. 다만 신규 운영체제 및 단말기와의 호환성, 외부 API 변경에 대한 대응은 보장되지 않습니다.
-
-공식 배포 저장소 이외의 경로에서 제공되는 APK 파일의 안전성 및 정상적인 작동은 보장하지 아니합니다.
 
 ## ⚠️ 서비스 이용 유의사항
 
@@ -76,5 +61,4 @@
 
 ---
 
-**Android Development on Hold since December 31, 2026.**
 
