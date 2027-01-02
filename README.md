@@ -1,6 +1,6 @@
+# 🚍 BusOni
 
-# 🚍 버스오니 (BusOni)
-**당신의 일상과 대중교통을 잇다.**
+**Connecting your everyday life with public transportation.**
 
 ![Platform](https://img.shields.io/badge/Platform-Android-3DDC84)
 ![Platform](https://img.shields.io/badge/Platform-iOS-3DDC84)
@@ -11,78 +11,88 @@
 ![Developer](https://img.shields.io/badge/Developer-MingSoft-2725B5)
 ![License](https://img.shields.io/badge/License-Proprietary-lightgrey)
 
-## 📖 서비스 소개
-버스오니(BusOni)는 MingSoft에서 독립적으로 개발 및 운영하는 수도권 시내버스 도착정보 앱입니다.
+## 📖 About BusOni
 
-공공데이터 Open API를 기반으로 실시간 버스 도착 예정 시간, 차량 위치, 노선 및 정류소 정보 등을 제공합니다.
+BusOni is a real-time bus arrival information application for the Seoul Metropolitan Area, independently developed and operated by MingSoft.
 
-## ✨ 주요 기능
-- 실시간 버스 도착 예정 정보 및 차량 위치 정보 조회
-- 자주 이용하는 노선은 즐겨찾기를 통해 간편하게 확인
-- 광고와 회원가입 절차 없이 쾌적한 이용 환경 제공
-- 라이트 모드 및 다크 모드 지원
+Powered by public data Open APIs, BusOni provides real-time estimated bus arrival times, vehicle locations, bus routes, and bus stop information.
 
-### 🤖 Android 특화 기능
-- 승차 및 하차 알림
-- 홈화면 위젯 지원
-- 비수도권 및 전국 시내버스 정보 베타 제공
-- 애플리케이션 내 소프트웨어 업데이트 확인
-- 갤럭시 태블릿 및 폴더블 기기에 특화된 UI 제공
+## ✨ Key Features
 
-### 🍎 iOS 및 iPadOS 특화 기능
-- 승차 및 하차 알림
-- 홈화면 및 잠금화면 위젯 지원
-- 서울 교통정보 시스템(TOPIS) 공지사항 제공
-- 온디바이스 번역을 통한 정류소명 영문 표기
-- iPad 전용 사용자 인터페이스 지원
-- iPhone Duo의 폴더블 디스플레이 대응
+- Real-time bus arrival information and vehicle location tracking
+- Convenient access to frequently used bus routes through favorites
+- A clean user experience without advertisements or account registration
+- Light and dark mode support
 
-※ 지원 기능은 플랫폼, 운영체제 및 애플리케이션 버전에 따라 상이할 수 있습니다.
+### 🤖 Android-Specific Features
 
-※ 온디바이스 번역을 통해 제공되는 영문 정류소명은 공식 영문 명칭과 다를 수 있습니다.
+- Boarding and alighting alerts
+- Home screen widget support
+- Beta access to bus information outside the Seoul Metropolitan Area and across South Korea
+- In-app software update checks
+- Optimized user interfaces for Galaxy tablets and foldable devices
 
-## 📥 다운로드 및 설치
+### 🍎 iOS and iPadOS-Specific Features
+
+- Boarding and alighting alerts
+- Home screen and Lock Screen widget support
+- Official announcements from the Seoul Transport Operation and Information Service (TOPIS)
+- English bus stop names through on-device translation
+- Dedicated user interface support for iPad
+- Foldable display support for iPhone Duo
+
+※ Available features may vary depending on the platform, operating system, and application version.
+
+※ English bus stop names generated through on-device translation may differ from their official English names.
+
+## 📥 Download and Installation
+
 [![Android](https://img.shields.io/badge/Download-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/hyeyum0033/BusOni/releases/latest)
 [![iOS](https://img.shields.io/badge/Download-iOS-2725B5?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/kr/app/id6852371079)
 
-### Android 앱 설치 안내
-Android 버전은 GitHub Releases를 통해 무료로 배포됩니다.
+### Android Installation
 
-- [최신 버전 다운로드](https://github.com/hyeyum0033/BusOni/releases/latest)
-- [전체 배포 버전 및 변경사항](https://github.com/hyeyum0033/BusOni/releases)
-- [Google Play 프로텍트 안내](https://github.com/hyeyum0033/BusOni/wiki/Google-Play-프로텍트-안내)
+The Android version is available free of charge through GitHub Releases.
 
-### iOS 및 iPadOS 앱 설치 안내
-iOS 및 iPadOS 버전은 Apple의 공식 App Store를 통해 무료로 설치할 수 있습니다.
+- [Download the latest version](https://github.com/hyeyum0033/BusOni/releases/latest)
+- [All releases and changelogs](https://github.com/hyeyum0033/BusOni/releases)
+- [Google Play Protect Information](https://github.com/hyeyum0033/BusOni/wiki/Google-Play-프로텍트-안내)
 
-- [App Store에서 다운로드](https://apps.apple.com/kr/app/id6852371079)
+### iOS and iPadOS Installation
 
-## 💬 고객지원
-서비스 이용 중 발생하는 오류 및 기능 개선 건의는 다음 경로를 통해 접수하실 수 있습니다.
+The iOS and iPadOS versions are available free of charge through Apple's official App Store.
+
+- [Download on the App Store](https://apps.apple.com/kr/app/id6852371079)
+
+## 💬 Customer Support
+
+Bug reports and feature suggestions may be submitted through the following channel:
 
 - [GitHub Issues](https://github.com/hyeyum0033/BusOni/issues)
 
-Android 버전의 경우 개발 보류에 따라 오류 수정 및 기능 개선 사항의 반영이 지연되거나 제한될 수 있습니다.
+As Android development is currently on hold, bug fixes and feature improvements for the Android version may be delayed or limited.
 
-## ⚠️ 서비스 이용 유의사항
-버스오니는 국가기관, 지방자치단체 및 공공데이터 제공기관의 공식 애플리케이션이 아닙니다.
+## ⚠️ Important Service Notices
 
-교통 상황, GPS 오차, 통신망 상태 및 공공데이터 갱신 주기 등에 따라 실제 운행 현황과 상이할 수 있습니다.
+BusOni is not an official application of any government agency, local government, or public data provider.
 
-공공데이터 제공기관의 시스템 점검, 장애 또는 운영 정책 변경에 따라 서비스의 전부 또는 일부가 제한될 수 있습니다.
+Information displayed in the application may differ from actual bus operating conditions due to traffic conditions, GPS inaccuracies, network conditions, and public data update intervals.
 
-## © 저작권 및 배포 정책
-본 저장소는 버스오니의 소프트웨어 배포, 공식 문서 제공 및 고객지원을 목적으로 운영됩니다.
+All or part of the service may be restricted due to system maintenance, outages, or changes in the operational policies of public data providers.
 
-본 저장소의 공개 여부와 관계없이 버스오니는 오픈소스 소프트웨어가 아니며, 애플리케이션의 소스코드는 공개하지 않습니다.
+## © Copyright and Distribution Policy
 
-애플리케이션의 디자인, 사용자 인터페이스, 로고 및 프로그램에 대한 지식재산권은 MingSoft 또는 정당한 권리자에게 귀속됩니다.
+This repository is maintained for the purposes of BusOni software distribution, official documentation, and customer support.
 
-공공데이터 및 외부 제공 자료에 대한 권리는 해당 자료의 원권리자에게 귀속됩니다.
+Regardless of the public availability of this repository, BusOni is not open-source software, and the application's source code is not publicly disclosed.
+
+Intellectual property rights relating to the application's design, user interface, logo, and software belong to MingSoft or their respective lawful rights holders.
+
+Rights to public data and externally provided materials belong to their respective original rights holders.
 
 ---
 
-**회원가입 없이, 광고 없이, 구독 없이.**
+**No sign-ups. No ads. No subscriptions.**
 
 **BusOni — Your Everyday Transit Companion.**
 
