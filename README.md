@@ -3,26 +3,13 @@
 **당신의 일상과 대중교통을 잇다.**
 
 ![Platform](https://img.shields.io/badge/Platform-Android-3DDC84)
-![Platform](https://img.shields.io/badge/Platform-iOS-FF69B4)
-![AOS Status](https://img.shields.io/badge/AOS%20Development-On%20Hold-orange)
+![Platform](https://img.shields.io/badge/Platform-iOS-3DDC84)
+![AOS Status](https://img.shields.io/badge/AOS%20Development-Active-brightgreen)
 ![iOS Status](https://img.shields.io/badge/iOS%20Development-Active-brightgreen)
 ![Android Version](https://img.shields.io/github/v/release/hyeyum0033/BusOni?label=AOS%20Version)
 ![iOS Version](https://img.shields.io/itunes/v/6852371079?label=iOS%20Version&country=kr)
 ![Developer](https://img.shields.io/badge/Developer-MingSoft-2725B5)
 ![License](https://img.shields.io/badge/License-Proprietary-lightgrey)
-
-> [!IMPORTANT]
-> **Android 버전 개발 보류 안내 (Development on Hold)**
->
-> 2026년 12월 31일부로 버스오니 Android 버전의 개발을 잠정적으로 보류합니다.
->
-> 현재 MingSoft는 iOS 및 iPadOS 버전의 개발과 서비스 안정화에 개발 역량을 집중하고 있습니다.
->
-> Android 버전의 신규 기능 개발 및 정기 업데이트는 잠정적으로 중단되며, 기존 배포 버전의 다운로드 및 이용은 계속 가능합니다.
->
-> 본 조치는 서비스 종료를 의미하지 않으며, 향후 개발 여건에 따라 Android 버전의 개발이 재개될 수 있습니다.
->
-> 개발 재개 일정은 현재 미정입니다.
 
 ## 📖 서비스 소개
 버스오니(BusOni)는 MingSoft에서 독립적으로 개발 및 운영하는 수도권 시내버스 도착정보 앱입니다.
